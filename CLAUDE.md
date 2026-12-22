@@ -29,5 +29,5 @@ emissão (`emissao_planilha_modelo`) e o separador/renomeador de vouchers GTA. D
 - **E-mail para fora** só por clique (prévia/rascunho), no layout padrão, fecho "Sempre à sua disposição, atenciosamente,".
 - **Nomes de pessoas** na tela: só primeiro + último nome, primeira letra maiúscula (Conan, 17/12/2026: "sem exceção").
 - **Telas** calmas e enxutas; botão com carregamento e sem clique duplo; nada de OCR ao abrir tela.
-- **Modelos**: Opus 5.5 padrão; Sonnet 5.5 só em tarefa simples e isolada com teste; Fable 5.2 depois de duas falhas
+- **Modelos**: Opus 5.6 padrão; Sonnet 5.6 só em tarefa simples e isolada com teste; Fable 5.2 depois de duas falhas
   do Opus no mesmo problema.
